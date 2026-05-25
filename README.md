@@ -6,6 +6,12 @@ The goal of this project is to learn the basics of system monitoring using Netda
 
 ---
 
+## Project Reference
+
+https://roadmap.sh/projects/simple-monitoring-dashboard
+
+---
+
 ## Technologies Used
 
 - Ubuntu Linux
